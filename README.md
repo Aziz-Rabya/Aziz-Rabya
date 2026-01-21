@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi 👋 I'm Azize
 
-<!--
-**Aziz-Rabya/Aziz-Rabya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-stack Web Developer  
+🔐 Interested in Cybersecurity & Ethical Hacking  
+🌍 Based in Morocco
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=flat&logo=javascript)
+![React](https://img.shields.io/badge/React-black?style=flat&logo=react)
+![Linux](https://img.shields.io/badge/Linux-black?style=flat&logo=linux)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently
+- Building full-stack projects with Next.js
+- Learning cybersecurity & networking
+- Improving problem-solving and CS fundamentals
+### 📌 Featured Projects
+- 🏦 **Banking App** – Next.js, TypeScript, MongoDB  
+- 🛒 **E-commerce Website** – WordPress / Custom Theme  
+- 🔐 **Security Labs** – XSS, SQLi practice
+
+  
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+### 📫 Contact
+- LinkedIn: your-link
+- Email: your-email
+
+  
