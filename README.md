@@ -58,19 +58,4 @@ Full-stack JavaScript developer interested in backend systems and web security f
 
 ---
 
-## 📫 Connect With Me
-<p align="left">
-  <a href="https://github.com/Aziz-Rabya">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" width="30" />
-  </a>
-  <a href="https://linkedin.com/in/aziz-rabya-2a77a6375">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="30" />
-  </a>
-  <a href="https://twitter.com/Aziz__3001">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="30" />
-  </a>
-</p>
-
----
-
 > “If you want to win the lottery you gotta make the money to buy a ticket first.”
